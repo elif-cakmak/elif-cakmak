@@ -36,8 +36,8 @@ My career goal is to become a Full Stack Developer by building user-focused, sca
 
 - Full Stack Development
 - Web Development
+- Object-Oriented Programming
 - Software Engineering
-- Problem Solving
 
 ---
 
