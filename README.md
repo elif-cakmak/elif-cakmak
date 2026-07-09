@@ -12,7 +12,7 @@ I am a Software Engineering student passionate about software development and co
 
 Throughout my academic journey, I have gained experience in Object-Oriented Programming with C#, Windows Forms desktop application development, database management, algorithms, data structures, and Geographic Information Systems (GIS). I have also worked on academic projects using C#, PostgreSQL, PostGIS, and QGIS.
 
-My career goal is to become a Full Stack Developer by building user-focused, scalable, and efficient software solutions. I enjoy exploring new technologies, improving my technical skills, and turning ideas into real-world projects.
+My career goal is to become a Full Stack Developer by building user-focused, scalable, and efficient software solutions. I enjoy learning new technologies, improving my technical skills, and turning ideas into real-world projects.
 
 ---
 
