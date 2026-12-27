@@ -6,7 +6,7 @@ Right now I’m learning how to design REST APIs, test permissions, and connect 
 
 [![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-634492?style=for-the-badge)](https://www.linkedin.com/in/elifckmk/)
 
-## Featured project
+## Featured projects
 
 | [Sakin Sosyal Ağ](https://github.com/elif-cakmak/sakin-sosyal-ag) · Backend Developer |
 | :--- |
@@ -14,6 +14,12 @@ Right now I’m learning how to design REST APIs, test permissions, and connect 
 | I built **15 REST endpoints** with Node.js, Express, and SQLite for posts, feeds, reactions, comments, and reports. I put the daily quota check and the new post in one database transaction so two simultaneous requests can’t both use the last slot. |
 | I wrote **39 automated tests** covering cases such as the midnight quota reset in Türkiye, comment permissions, and pagination when posts share a timestamp. |
 | [Backend services](https://github.com/elif-cakmak/sakin-sosyal-ag/tree/kisi2-gonderi/backend/src/services) · [Test suite](https://github.com/elif-cakmak/sakin-sosyal-ag/tree/kisi2-gonderi/backend/tests/kisi2) · [API contract](https://github.com/elif-cakmak/sakin-sosyal-ag/blob/kisi2-gonderi/docs/api-sozlesmesi.md) |
+
+| [UNO Online](https://github.com/elif-cakmak/uno-online-winforms) · Visual Programming team project |
+| :--- |
+| My classmates and I built a multiplayer card game with **C#, .NET 8, and Windows Forms**. Players can create a room, join from the lobby, and take turns over a TCP connection. |
+| The server manages connections and game rooms. A shared library handles the deck, turn order, scoring, and timeouts. A console demo shows how to rebuild the draw pile while keeping the top discard in play. |
+| [Windows Forms client](https://github.com/elif-cakmak/uno-online-winforms/tree/main/UNO.Client) · [TCP server](https://github.com/elif-cakmak/uno-online-winforms/tree/main/UNO.Server) · [Game logic](https://github.com/elif-cakmak/uno-online-winforms/tree/main/UNO.Shared/Logic) |
 
 ## Technologies & tools
 
@@ -31,6 +37,6 @@ Right now I’m learning how to design REST APIs, test permissions, and connect 
 
 ## GitHub activity
 
-![Public repository languages by code size including forks: JavaScript 81.9%, CSS 12.3%, HTML 5.8%. Seven contributions and a one-day streak at the time of this snapshot.](./assets/activity.svg)
+![3 public repositories, including 1 fork. JavaScript 66.71%, C# 18.50%, CSS 10.05%, HTML 4.74%. 10 contributions and a one-day streak.](./assets/activity.svg?v=2)
 
-<sub>Snapshot taken before this profile update on 27 Dec 2026. Language shares include the full team fork. GitHub updates the contribution calendar below automatically.</sub>
+<sub>Snapshot taken on 27 Dec 2026 before this profile update. Language shares reflect code size across entire public repositories, including team projects and forks. The contribution calendar below updates automatically.</sub>

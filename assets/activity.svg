@@ -2,18 +2,19 @@
 <rect width="1100" height="232" rx="18" fill="#F7F4FC"/>
 <g font-family="Arial,sans-serif" font-size="19" fill="#362351">
 <text x="38" y="48" font-size="23" font-weight="bold">Languages by code size</text>
-<rect x="38" y="79" width="524" height="19" rx="9" fill="#DD85AD"/>
-<path d="M48 79H467V98H48A9.5 9.5 0 0 1 48 79" fill="#7751AB"/><rect x="467" y="79" width="65" height="19" fill="#388879"/>
-<circle cx="46" cy="137" r="7" fill="#7751AB"/><text x="61" y="143">JavaScript 81.9%</text>
-<circle cx="252" cy="137" r="7" fill="#388879"/><text x="267" y="143">CSS 12.3%</text>
-<circle cx="411" cy="137" r="7" fill="#DD85AD"/><text x="426" y="143">HTML 5.8%</text>
-<text x="38" y="194">2 public repositories · 1 fork</text>
+<defs><clipPath id="bar"><rect x="38" y="68" width="530" height="18" rx="9"/></clipPath></defs>
+<g clip-path="url(#bar)"><rect x="38" y="68" width="530" height="18" fill="#7751AB"/><rect x="391.56" y="68" width="98.04" height="18" fill="#C65B96"/><rect x="489.6" y="68" width="53.25" height="18" fill="#388879"/><rect x="542.85" y="68" width="26" height="18" fill="#C57832"/></g>
+<g transform="translate(46 118)"><circle r="7" fill="#7751AB"/><text x="16" y="6">JavaScript 66.71%</text></g>
+<g transform="translate(321 118)"><circle r="7" fill="#C65B96"/><text x="16" y="6">C# 18.50%</text></g>
+<g transform="translate(46 152)"><circle r="7" fill="#388879"/><text x="16" y="6">CSS 10.05%</text></g>
+<g transform="translate(321 152)"><circle r="7" fill="#C57832"/><text x="16" y="6">HTML 4.74%</text></g>
+<text x="38" y="202">3 public repositories · 1 fork</text>
 <path stroke="#D7CFE6" d="M610 30V202"/>
-<text x="658" y="48" font-size="23" font-weight="bold">7 contributions · 1-day streak</text>
+<text x="658" y="48" font-size="23" font-weight="bold">10 contributions · 1-day streak</text>
 <text x="658" y="75" font-size="17">Monthly activity · Jul–Dec 2026</text>
 <rect x="670" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="670" y="90" width="34" height="74" rx="6" fill="#9360B9"/><text x="687" y="194" text-anchor="middle">Jul</text>
 <rect x="737" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="737" y="164" width="34" height="0" rx="6" fill="#9360B9"/><text x="754" y="194" text-anchor="middle">Aug</text>
 <rect x="804" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="804" y="164" width="34" height="0" rx="6" fill="#9360B9"/><text x="821" y="194" text-anchor="middle">Sep</text>
 <rect x="871" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="871" y="164" width="34" height="0" rx="6" fill="#9360B9"/><text x="888" y="194" text-anchor="middle">Oct</text>
 <rect x="938" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="938" y="164" width="34" height="0" rx="6" fill="#9360B9"/><text x="955" y="194" text-anchor="middle">Nov</text>
-<rect x="1005" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="1005" y="134" width="34" height="30" rx="6" fill="#9360B9"/><text x="1022" y="194" text-anchor="middle">Dec</text></g></svg>
+<rect x="1005" y="90" width="34" height="74" rx="6" fill="#E7E1F2"/><rect x="1005" y="90" width="34" height="74" rx="6" fill="#9360B9"/><text x="1022" y="194" text-anchor="middle">Dec</text></g></svg>
